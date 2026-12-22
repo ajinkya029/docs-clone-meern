@@ -141,7 +141,7 @@
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url> docs-clone
+git clone https://github.com/ajinkya029/docs-clone-meern.git
 cd docs-clone-mern
 npm run install:all
 ```
